@@ -27,5 +27,9 @@ ML/AI engineer and robotics developer. I build agentic systems across perception
 - Tools: Python, ROS 2, MoveIt 2, LangGraph, YOLO, FAISS, Docker, AWS.
 
 <p align="center">
+  <img src="https://skillicons.dev/icons?i=py,js,ros,opencv,docker,aws,redis,linux,sqlite,fastapi,cloudflare,workers,git&amp;perline=13&amp;theme=dark" alt="Python, JavaScript, ROS, OpenCV, Docker, AWS, Redis, Linux, SQLite, FastAPI, Cloudflare, Workers, Git">
+</p>
+
+<p align="center">
   <img src="https://raw.githubusercontent.com/mekala-2405/mekala-2405/main/assets/contribution-graph.svg" alt="GitHub contribution activity over the last 12 months" width="820">
 </p>
